@@ -1,0 +1,7 @@
+metric,value
+customers,9999.0
+repeat_customers,9993.0
+repeat_rate_pct,99.93999399939995
+repeat_within_90d,4471.0
+repeat_within_90d_pct,44.71447144714472
+avg_tickets_per_customer,10.001000100010002
