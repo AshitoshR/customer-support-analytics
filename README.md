@@ -213,7 +213,7 @@ The queries cover:
 
 ## Charts
 
-![Ticket volumn by category](outputs\charts\ticket_volume_by_category.png)
+![Ticket volumn by category](outputs/charts/ticket_volume_by_category.png)
 
 ![Average resolution time](outputs/charts/avg_resolution_by_category.png)
 
