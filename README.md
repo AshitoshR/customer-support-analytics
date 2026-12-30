@@ -211,6 +211,13 @@ The queries cover:
 * Repeat-customer analysis
 * Root-cause hotspots by issue type and product area
 
+## SQL Analysis and Results
+
+The project includes five MySQL analyses covering ticket volume, backlog trends, SLA adherence, repeat customers, and root-cause analysis.
+
+- [SQL Analysis Queries](sql/analysis_queries.sql)
+- [SQL Query Results and Business Insights](sql/query_results.md)
+
 ## Charts
 
 ![Ticket volumn by category](outputs/charts/ticket_volume_by_category.png)
