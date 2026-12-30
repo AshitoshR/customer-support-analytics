@@ -6,9 +6,9 @@ This document presents the results of five analytical SQL queries executed on th
 
 The analysis focuses on ticket distribution, resolution performance, backlog trends, SLA adherence, repeat customer behavior, and operational root causes.
 
-\---
+---
 
-## 1\. Ticket Volume and Resolution Performance by Issue Type
+## 1. Ticket Volume and Resolution Performance by Issue Type
 
 **Objective:** Analyze ticket volume, average resolution time, open ticket percentage, SLA breach rate, and customer satisfaction across different issue types.
 
@@ -34,9 +34,9 @@ The analysis focuses on ticket distribution, resolution performance, backlog tre
 
 **Business Interpretation:** SLA performance is a systemic issue rather than a problem limited to a particular support category. Improving resolution capacity and addressing low-satisfaction issue types should be prioritized.
 
-\---
+---
 
-## 2\. Weekly Backlog Analysis
+## 2. Weekly Backlog Analysis
 
 **Objective:** Examine weekly ticket inflow, resolution capacity, net backlog change, and cumulative backlog growth.
 
@@ -66,9 +66,9 @@ The analysis focuses on ticket distribution, resolution performance, backlog tre
 
 **Business Interpretation:** The support operation has a structural capacity gap. Increasing resolution capacity or reducing incoming ticket volume through automation and self-service is necessary to control backlog growth.
 
-\---
+---
 
-## 3\. SLA Breach Analysis by Issue Type and Priority
+## 3. SLA Breach Analysis by Issue Type and Priority
 
 **Objective:** Identify SLA performance across issue types and priority levels to determine where service-level commitments are being missed.
 
@@ -103,9 +103,9 @@ The analysis focuses on ticket distribution, resolution performance, backlog tre
 
 **Business Interpretation:** Support leadership should improve urgent-ticket prioritization.
 
-\---
+---
 
-## 4\. Repeat Customer Analysis
+## 4. Repeat Customer Analysis
 
 **Objective:** Identify customers generating the highest number of support tickets and examine their unresolved tickets, SLA breaches, reopened tickets, and satisfaction levels.
 
@@ -135,9 +135,9 @@ The analysis focuses on ticket distribution, resolution performance, backlog tre
 
 **Business Interpretation:** Customers generating repeated tickets should be monitored to identify unresolved issues and recurring support problems. A customer-level monitoring system can help prioritize accounts requiring additional attention.
 
-\---
+---
 
-## 5\. Root-Cause Analysis by Issue Type and Product Area
+## 5. Root-Cause Analysis by Issue Type and Product Area
 
 **Objective:** Identify combinations of support issue types and product areas associated with high SLA breaches, longer resolution times, frequent reopenings, and low customer satisfaction.
 
@@ -173,7 +173,7 @@ The analysis focuses on ticket distribution, resolution performance, backlog tre
 
 **Business Interpretation:** Login/authentication and API integration are important areas for operational improvement. Dedicated troubleshooting procedures, better monitoring, and improved technical documentation could help reduce recurring issues and improve customer satisfaction.
 
-\---
+---
 
 ## Overall SQL Analysis Conclusion
 
